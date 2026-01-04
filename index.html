@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<title>Sötinn 滴所</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Sötinn 滴所</a>
+    <a href="space.html">空間設計</a>
+    <a href="drink.html">飲品</a>
+    <a href="location.html">位置資訊</a>
+</nav>
+
+<section class="hero" style="background-image:url('./images/首頁1')">
+    <div class="hero-text">
+        <h1>Sötinn 滴所</h1>
+        <p>在雲林，為日常留下片刻緩慢</p>
+    </div>
+
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+  }
+
+  .slider {
+    width: 950px;
+    height: 650px;
+    overflow: hidden;
+    margin: auto;
+    position: relative;
+  }
+
+  .slides {
+    display: flex;
+    width: 300%;
+    transition: transform 1s ease;
+  }
+
+  .slides img {
+    width: 950px;
+    height: 650px;
+    object-fit: cover;
+  }
+</style>
+</head>
+
+<body>
+
+
+
+<div class="slider">
+  <div class="slides" id="slides">
+    <img src="./images/首頁2">
+    <img src="./images/首頁3.jpg">
+    <img src="./images/首頁4.jpg">
+    <img src="./images/空間2.webp">
+  </div>
+</div>
+
+<script>
+  let index = 0;
+  const slides = document.getElementById("slides");
+  const totalSlides = slides.children.length;
+
+  setInterval(() => {
+    index++;
+
+    if (index >= totalSlides) {
+      index = 0;
+    }
+
+    slides.style.transform = `translateX(-${index * 950}px)`;
+  }, 3800); 
+</script>
+
+
+</section>
+
+
+
+<footer>
+    Sötinn 滴所
+</footer>
+
+</body>
+</html>

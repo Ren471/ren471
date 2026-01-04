@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: #f6f5f2;
+    color: #3a3a3a;
+    line-height: 1.8;
+}
+
+/* 導覽列 */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgb(218, 170, 98);
+    padding: 18px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: #3a3a3a;
+    font-weight: 500;
+}
+
+nav a:hover {
+    border-bottom: 2px solid #3a3a3a;
+}
+
+/* 頁面區塊 */
+section {
+    padding: 130px 5% 80px;
+}
+
+/* 首頁大圖 */
+.hero {
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero-text {
+    background-color: rgba(255, 183, 75, 0.849);
+    padding: 50px 70px;
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+h4 {
+    font-size: 20px;
+}
+/* 文字限制 */
+
+/* 圖片下方文字 */
+.info {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.info h3 {
+  margin: 0;
+  font-weight: normal;
+}
+
+.info p {
+  margin: 4px 0 0;
+  color: #555;
+}
+div {
+  text-align: center;
+}
+
+/* 圖片 */
+.image-box img {
+    width: 60%;
+    display: block;
+    margin: 5px auto 0;
+    margin-top: 5px;
+    border-radius: 12px;
+}
+
+.container {
+  
+  max-width: 1500px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 30px;
+  }
+
+/* 輪播 */
+.carousel {
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.carousel-track {
+    display: flex;
+    width: 250%;
+    transition: transform 5.5s ease;
+    
+    
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+/* 底部 */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #e3e1dc;
+}
